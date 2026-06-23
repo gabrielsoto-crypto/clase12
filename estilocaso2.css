@@ -1,0 +1,87 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #f0f0f0;
+    font-family: Arial, sans-serif;
+    padding: 30px;
+}
+
+.page {
+    width: 80%;
+    margin: 2em auto;
+    padding: 1.5em;
+    border-radius: 2em;
+    background: white;
+    box-shadow:
+        4px 4px 10px rgba(0,0,0,0.3),
+        -2px -2px 8px rgba(255,255,255,0.8),
+        inset 0 0 6px rgba(0,0,0,0.05);
+}
+
+.page h1 {
+    font-size: 2em;
+    margin-bottom: 0.5em;
+    text-shadow:
+        1px 1px 0 #bbb,
+        2px 2px 0 #aaa,
+        3px 3px 0 #999,
+        4px 4px 0 #888,
+        5px 5px 10px rgba(0,0,0,0.4);
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: #333;
+}
+
+.page p {
+    margin-bottom: 1em;
+    line-height: 1.6;
+    color: #444;
+}
+
+.resaltar {
+    font-weight: bold;
+    text-shadow: 0 0 4px rgba(0,100,200,0.4);
+    color: #225588;
+}
+
+.botones {
+    margin-top: 1em;
+}
+
+.boton {
+    display: inline-block;
+    margin: 0.5em 0.3em;
+    padding: 0 1.5em;
+    height: 3em;
+    line-height: 3em;
+    color: #fff;
+    text-decoration: none;
+    text-transform: uppercase;
+    border-radius: 2em;
+    font-weight: bold;
+    background: linear-gradient(to bottom, #22cc66, #119944);
+    box-shadow:
+        0 4px 6px rgba(0,0,0,0.3),
+        inset 0 -2px 4px rgba(0,0,0,0.2);
+    transition: transform 0.1s, box-shadow 0.1s;
+}
+
+.boton:hover {
+    transform: translateY(-2px);
+    opacity: 0.9;
+    color: white;
+    box-shadow:
+        0 6px 10px rgba(0,0,0,0.35),
+        inset 0 -2px 4px rgba(0,0,0,0.2);
+}
+
+.boton:active {
+    transform: translateY(1px);
+    box-shadow:
+        0 1px 3px rgba(0,0,0,0.3),
+        inset 0 2px 4px rgba(0,0,0,0.3);
+}

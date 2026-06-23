@@ -1,0 +1,38 @@
+*{
+    margin:0;
+    padding:0;
+}
+
+body{
+    background:#ddd;
+}
+
+.menu{
+    width:900px;
+    margin:30px auto;
+    background:#9ACD32;
+    list-style:none;
+    border-radius:3px;
+    text-align:center;
+}
+
+.menu li{
+    display:inline-block;
+}
+
+.menu a{
+    display:block;
+    padding:20px 35px;
+    text-decoration:none;
+    color:white;
+    font-family:Arial;
+    font-weight:bold;
+}
+
+.menu a:hover{
+    background:#7cb518;
+}
+
+.menu a:active{
+    transform:scale(.95);
+}

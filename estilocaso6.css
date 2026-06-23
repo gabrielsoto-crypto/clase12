@@ -1,0 +1,64 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background: white;
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    display: flex;
+    gap: 0;
+}
+
+#div1, #div2, #div3 {
+    margin: 18px;
+    padding: 8px;
+    width: 240px;
+    height: 300px;
+    border: 3px solid blue;
+    vertical-align: top;
+    font-size: 14px;
+}
+
+/* DIV 1: overflow con puntos suspensivos, line-height 5% superior */
+#div1 {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    line-height: 1.05;
+    /* Simulamos puntos con white-space nowrap solo si es una sola línea,
+       pero como es texto largo usamos la técnica de mask */
+    display: -webkit-box;
+    -webkit-line-clamp: 10;
+    -webkit-box-orient: vertical;
+    line-height: 1.05;
+}
+
+#div1 .resalta {
+    font-size: 18px;
+    text-shadow: 3px 3px 0 red;
+}
+
+/* DIV 2: overflow hidden sin puntos, line-height 10% superior */
+#div2 {
+    overflow: hidden;
+    line-height: 1.10;
+}
+
+#div2 .resalta {
+    font-size: 18px;
+    text-shadow: -3px 3px 0 blue;
+}
+
+/* DIV 3: texto justificado, color #8B4513, line-height 20% superior */
+#div3 {
+    text-align: justify;
+    color: #8B4513;
+    overflow: hidden;
+    line-height: 1.20;
+}
+
+#div3 .resalta {
+    font-size: 18px;
+    text-shadow: 0 0 12px rgba(0, 200, 0, 0.9);
+    color: #8B4513;
+}
